@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+</head>
+
+<meta charset="UTF-8">
+<title>Nosso Filme ❤️</title>
+
+<style>
+  body {
+    margin: 0;
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+
+  .tela-inicial {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 50px;
+    color: red;
+  }
+
+  button {
+    padding: 15px 30px;
+    font-size: 20px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+
+  button:hover {
+    background: darkred;
+  }
+
+  .conteudo {
+    display: none;
+    padding: 40px;
+  }
+
+  .contador {
+    font-size: 25px;
+    margin-top: 20px;
+  }
+
+  .scroll-msg {
+    margin-top: 40px;
+    font-size: 18px;
+    opacity: 0.7;
+  }
+
+  .galeria {
+    margin-top: 100px;
+    padding: 20px;
+  }
+
+  .galeria h2 {
+    margin-bottom: 30px;
+  }
+
+  .fotos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .fotos img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+  }
+
+  .fotos img:hover {
+    transform: scale(1.1);
+  }
+  .fotos img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+/* Quando aparecer */
+.fotos img.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.fotos {
+  display: flex;
+  flex-direction: column !important;
+  align-items: center;
+}
+
+.fotos img {
+  display: block;
+    width: 300px;   /* aumenta aqui */
+  height: auto;
+  border-radius: 10px;
+}
+
+.fotos p {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 1px;
+  margin-top: 10px;
+   font-size: 18px;  /* aumenta o texto */
+  margin-bottom: 20px;
+}
+.botao {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #00aaff;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  background: #0088cc;
+  transform: scale(1.05);
+}
+.utmfoto img {
+  display: block;
+    width: 350px;   /* aumenta aqui */
+  height: auto;
+  border-radius: 10px;
+}
+.utmfoto{
+  display: flex;
+  flex-direction: column !important;
+  align-items: center;}
+
+.utmfoto p {
+margin-top: 10px;
+font-size: 18px;  /* aumenta o texto */
+margin-bottom: 20px;
+}
+.p2 {
+color: #e9e101;
+margin-top: 10px;
+font-size: 18px;  /* aumenta o texto */
+margin-bottom: 20px;
+width: 100%;
+text-align: right;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="tela-inicial">
+  <h1>NETFLIX ❤️</h1>
+  <h2>O Filme da Minha Vida: Jess (meu bem)</h2>
+  <button onclick="assistir()">Assistir</button>
+</div>
+
+<div class="conteudo" id="conteudo">
+  <button onclick="ativarSom()">💖 Ativar música</button>
+
+<audio autoplay loop muted id="musica">
+  <source src="musica site.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function ativarSom() {
+  const audio = document.getElementById("musica");
+  audio.muted = false;
+  audio.volume = 0.3;
+}
+</script>
+  <h2>Desde que você entrou na minha vida...</h2>
+  <p>Ela ficou muito mais bonita, leve e feliz</p>
+    <p>E não consigo imaginar ela sem você!</p>
+
+  <div class="contador" id="contador"></div>
+    <p>De namoro... (hihi)</p>
+  <div class="scroll-msg">Continua a história...</div>
+
+  <div class="galeria">
+    <h2>Nossos Momentos!</h2>
+
+ <video  width="600" height="350" controls autoplay muted controls loop>
+       <source src="vidiu.mp4" type="video/mp4">
+      </video>
+      <p>O começo</p>
+
+    <div class="fotos">
+
+      <img src="foto namoro (22).jpeg">
+      <p>E fomos nos aproximando cada vez mais</p>
+      <img src="foto namoro (21).jpeg">
+      <p>Nossas calls de algumas horas</p>
+      <img src="foto namoro (20).jpeg">
+      <p>Depois do Beto</p>
+      <img src="foto namoro (19).jpeg">
+      <p>Aladdinnn!</p>
+      <img src="foto namoro (18).jpeg">
+      <p>"Eu não sei..."</p>
+      <img src="foto namoro (17).jpeg">
+      <p>Nosso role no laguinho</p>
+      <img src="foto namoro (16).jpeg">
+      <p>Quase assumindos</p>
+      <img src="foto namoro (15).jpeg">
+      <p>Primeiro role em casa</p>
+      <img src="foto namoro (14).jpeg">
+      <p>Assumidos</p>
+      <img src="foto namoro (13).jpeg">
+      <p>Kirinhaa!!</p>
+      <img src="foto namoro (12).jpeg">
+      <p>Dia dos olhos</p>
+      <img src="foto namoro (11).jpeg">
+      <p>Estou autorizado?</p>
+      <img src="foto namoro (10).jpeg">
+      <p>Olhão linduu!</p>
+      <img src="foto namoro (9).jpeg">
+      <p>"Amanhecer, primeiro de Janeiro
+Com você"</p>
+      <img src="foto namoro (8).jpeg">
+      <p>Primeira caminhada longa</p>
+      <img src="foto namoro (7).jpeg">
+      <p>Pedido oficial</p>
+      <img src="foto namoro (6).jpeg">
+      <p>Dia do circo!</p>
+      <img src="foto namoro (5).jpeg">
+      <p>Primeiro acampamento!</p>
+      <img src="foto namoro (4).jpeg">
+      <p>Nosso EJC</p>
+      <img src="foto namoro (3).jpeg">
+      <p>Saltoo!</p>
+      <img src="foto namoro (2).jpeg">
+      <p>Niver da Bia</p>
+      <img src="foto namoro (1).jpeg">
+      <p>ATÉ NO ESPAÇO!!!!</p>
+    </div>
+    <div class="utmfoto">
+      <img src="começo.jpeg">
+      <p>E a nossa historia esta apenas no começo...</p>
+
+      <p class="p2">TO BE CONTINUED...</p>
+    </div>
+  </div>
+    <a href="cuaakk.html" class="botao">Ultima surpresa...</a>
+</div>
+
+<script>
+  function assistir() {
+    document.querySelector(".tela-inicial").style.display = "none";
+    document.getElementById("conteudo").style.display = "block";
+  }
+
+  const inicio = new Date("2026-01-25 18:00:00");
+
+  function atualizarContador() {
+    const agora = new Date();
+    const diff = agora - inicio;
+
+    const dias = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const horas = Math.floor(diff / (1000 * 60 * 60)) % 24;
+    const minutos = Math.floor(diff / (1000 * 60)) % 60;
+    const segundos = Math.floor(diff / 1000) % 60;
+
+    document.getElementById("contador").innerHTML =
+      `Estamos juntos há <br><b>${dias} dias, ${horas}h ${minutos}m ${segundos}s</b>`;
+  }
+
+  setInterval(atualizarContador, 1000);
+
+  const imagens = document.querySelectorAll(".fotos img");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  });
+
+  imagens.forEach(img => {
+    observer.observe(img);
+  });
+</script>
+
+</body>
+</html>

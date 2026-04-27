@@ -1,0 +1,13 @@
+.fotos {
+  display: flex;
+  flex-direction: column !important;
+  align-items: center;
+}
+
+.fotos img {
+  display: block;
+}
+
+.fotos p {
+  margin-top: 10px;
+}
